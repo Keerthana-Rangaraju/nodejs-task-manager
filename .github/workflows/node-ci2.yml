@@ -1,0 +1,36 @@
+name: Node.js 2
+
+on:
+  workflow_dispatch:
+    inputs:
+      node-version:
+        description: Node.js version
+        required: true
+        type: choice
+        options:
+          - '18'
+          - '20'
+          - '22'
+        default: '20'
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  node_version:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: node-actions-practice
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ inputs.node-version || '20' }}
+      - name: Install dependencies
+        run: npm install
+      - name: Run tests
+        run: npm test
