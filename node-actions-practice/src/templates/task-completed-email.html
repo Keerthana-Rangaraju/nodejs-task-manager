@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Completed</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f5f3ff; font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #f5f3ff; padding: 40px 12px;">
+        <tr>
+            <td align="center">
+
+                <!-- Card -->
+                <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="max-width: 600px; width: 100%; background-color: #ffffff; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 20px rgba(79, 70, 229, 0.12);">
+
+                    <!-- Header -->
+                    <tr>
+                        <td align="center" style="background-color: #312e81; padding: 22px 24px;">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                    <td style="background-color: #ffffff; border-radius: 6px; width: 30px; height: 30px; text-align: center; vertical-align: middle; font-size: 20px; font-weight: bold; color: #4f46e5; line-height: 30px;">&#10003;</td>
+                                    <td style="padding-left: 12px; font-size: 22px; font-weight: 600; color: #ffffff;">Task Manager</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Illustration -->
+                    <tr>
+                        <td align="center" style="padding: 36px 24px 0; font-size: 72px; line-height: 1;">
+                            🏆
+                        </td>
+                    </tr>
+
+                    <!-- Heading -->
+                    <tr>
+                        <td align="center" style="padding: 22px 40px 4px;">
+                            <h1 style="margin: 0 0 12px; font-size: 26px; color: #111827;">Great Job, {{name}}! 🎉</h1>
+                            <p style="margin: 0; font-size: 16px; color: #374151;">You've successfully completed the task:</p>
+                        </td>
+                    </tr>
+
+                    <!-- Completed task box -->
+                    <tr>
+                        <td align="center" style="padding: 22px 40px 8px;">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="background-color: #ecfdf5; border-radius: 10px; width: 100%; max-width: 440px;">
+                                <tr>
+                                    <td align="center" style="padding: 18px 20px; font-size: 16px; font-weight: 600; color: #111827;">
+                                        <span style="display: inline-block; background-color: #10b981; color: #ffffff; width: 22px; height: 22px; line-height: 22px; border-radius: 50%; text-align: center; font-size: 13px; margin-right: 8px;">&#10003;</span>
+                                        {{taskTitle}}
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Message -->
+                    <tr>
+                        <td align="center" style="padding: 22px 40px 6px; font-size: 16px; color: #374151;">
+                            Keep up the good work! 💪
+                        </td>
+                    </tr>
+
+                    <!-- Button -->
+                    <tr>
+                        <td align="center" style="padding: 22px 40px 36px;">
+                            <a href="{{dashboardUrl}}" style="display: inline-block; background-color: #4f46e5; color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 600; padding: 12px 28px; border-radius: 8px;">
+                                See My Progress &rarr;
+                            </a>
+                        </td>
+                    </tr>
+
+                    <!-- Sign-off -->
+                    <tr>
+                        <td align="center" style="background-color: #eef2ff; padding: 24px; font-size: 14px; color: #374151;">
+                            Team Task Manager <span style="color: #ef4444;">&#10084;</span>
+                        </td>
+                    </tr>
+
+                </table>
+
+                <p style="margin: 20px 0 0; font-size: 12px; color: #9ca3af;">
+                    You received this email because you completed a task in Task Manager.
+                </p>
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
